@@ -4,7 +4,7 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "start": "node server.js",
+    "start": "json-server db.json --port ${PORT:-3004}",
     "dev": "json-server --watch db.json --port 3004",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
